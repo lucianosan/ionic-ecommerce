@@ -1,0 +1,28 @@
+<ion-tabs>
+  <ion-tab-bar slot="bottom" class="custom-tab-bar">
+    <ion-tab-button tab="home" href="/tabs/home">
+      <ion-icon aria-hidden="true" name="home-outline"></ion-icon>
+      <ion-label>Início</ion-label>
+    </ion-tab-button>
+
+    <ion-tab-button tab="search" href="/tabs/search">
+      <ion-icon aria-hidden="true" name="search-outline"></ion-icon>
+      <ion-label>Buscar</ion-label>
+    </ion-tab-button>
+
+    <ion-tab-button tab="cart" href="/tabs/cart">
+      <ion-icon aria-hidden="true" name="cart-outline"></ion-icon>
+      <ion-label>Carrinho</ion-label>
+      
+      <!-- Badge reativo conectado ao Signal -->
+      @if (cartService.count() > 0) {
+        <ion-badge color="danger">{{ cartService.count() }}</ion-badge>
+      }
+    </ion-tab-button>
+
+    <ion-tab-button tab="profile" href="/tabs/profile">
+      <ion-icon aria-hidden="true" name="person-outline"></ion-icon>
+      <ion-label>Perfil</ion-label>
+    </ion-tab-button>
+  </ion-tab-bar>
+</ion-tabs>
